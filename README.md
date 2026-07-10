@@ -1,4 +1,5 @@
 Predictive Analytics System: Multi-Class Demand Forecasting & Business Intelligence
+
 📌 Project Overview
 
 This project focuses on transitioning from descriptive, historical analytics to advanced forward-looking predictive modeling. Utilizing a sales transaction retail dataset, this study implements an end-to-end Machine Learning pipeline to categorize and forecast consumer product demand categories (QuantityCategory). By isolating pricing variations, temporal purchase behaviors, and geographic trends, this system bridges data engineering with predictive business intelligence to optimize inventory control and streamline supply chain logistics.
